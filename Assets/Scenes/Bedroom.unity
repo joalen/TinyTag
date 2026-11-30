@@ -1453,7 +1453,7 @@ MonoBehaviour:
   playerCameras:
   - {fileID: 410923288}
   - {fileID: 452941595}
-  roundLength: 90
+  roundLength: 45
   countdownLength: 3
   tagCooldown: 3
   tagFreeze: 1.5

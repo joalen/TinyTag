@@ -18,7 +18,7 @@ public class GameManager : MonoBehaviour
     public ThirdPersonCamera[] playerCameras;
 
     [Header("Rules")]
-    public float roundLength = 90f;
+    public float roundLength = 45f;
     public float countdownLength = 3f;
     [Tooltip("Seconds after a tag before another tag can happen (no instant tag-backs)")]
     public float tagCooldown = 3f;

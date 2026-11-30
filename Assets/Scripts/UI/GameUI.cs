@@ -166,7 +166,7 @@ public class GameUI : MonoBehaviour
 
         var timerBg = Panel(hudRoot.transform, "TimerBg", Dim, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(220, 90));
         ((RectTransform)timerBg.transform).anchoredPosition = new Vector2(0, -55);
-        timerText = Label(timerBg.transform, "1:30", 64, Color.white);
+        timerText = Label(timerBg.transform, "0:45", 64, Color.white);
 
         centerText = Label(hudRoot.transform, "", 220, Color.white);
         centerText.gameObject.AddComponent<Outline>().effectDistance = new Vector2(4, -4);
