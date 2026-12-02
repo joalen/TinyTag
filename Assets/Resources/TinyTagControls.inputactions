@@ -239,6 +239,28 @@
                 },
                 {
                     "name": "",
+                    "id": "5aae2314-a324-4d7a-b6d9-bbd3ed499e18",
+                    "path": "<Keyboard>/rightAlt",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "KeyboardP2",
+                    "action": "Jump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "500752e3-53c1-4eed-a059-28941a2c6591",
+                    "path": "<Keyboard>/rightMeta",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "KeyboardP2",
+                    "action": "Jump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "9622679a-da43-4e06-8947-c63ea793ef8a",
                     "path": "<Gamepad>/buttonSouth",
                     "interactions": "",

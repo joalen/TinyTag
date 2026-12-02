@@ -218,8 +218,7 @@ public class GameUI : MonoBehaviour
 
         var controls = Label(menuPanel.transform,
             "<b>P1 DUCK</b>   WASD move · Space jump · Left Shift sprint · hold F climb · Q / E turn camera (or mouse)\n" +
-            "<b>P2 FROG</b>   Arrows move · Right Ctrl (or Numpad 0) jump · Right Shift sprint · hold / climb · , / . turn camera\n" +
-            "<b>GAMEPADS</b>   Left stick move · A jump · LT sprint · hold RT climb · Right stick look\n\n" +
+            "<b>P2 FROG</b>   Arrows move · Right Ctrl / Right Option / Right Cmd jump · Right Shift sprint · hold / climb · , / . turn camera\n\n" +
             "Whoever is \"it\" has a red diamond over their head. Climb furniture: walk into it and hold climb.",
             28, new Color(0.85f, 0.85f, 0.9f));
         Place(controls.rectTransform, new Vector2(0.1f, 0.3f), new Vector2(0.9f, 0.58f), Vector2.zero, Vector2.zero);

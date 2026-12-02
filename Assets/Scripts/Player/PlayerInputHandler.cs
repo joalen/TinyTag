@@ -8,7 +8,7 @@ using UnityEngine.InputSystem;
 /// so two players can share one keyboard without controlling each other.
 ///
 /// Player 0: WASD, Space jump, Left Shift sprint, F climb, Q/E turn camera, mouse look, gamepad #1
-/// Player 1: Arrows, Right Ctrl / Numpad 0 jump, Right Shift sprint, / climb, comma/period turn camera, gamepad #2
+/// Player 1: Arrows, Right Ctrl / Right Alt(Option) / Right Cmd / Numpad 0 jump, Right Shift sprint, / climb, comma/period turn camera, gamepad #2
 /// </summary>
 public class PlayerInputHandler : MonoBehaviour
 {

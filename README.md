@@ -15,7 +15,7 @@ In our version, a rubber duck and a rubber frog face off in local split-screen i
 | | Duck (Player 1) | Frog (Player 2) |
 |---|---|---|
 | Move | W A S D | Arrow keys |
-| Jump | Space | Right Ctrl (or Numpad 0) |
+| Jump | Space | Right Ctrl, Right Option, or Right Cmd |
 | Sprint | Left Shift | Right Shift |
 | Turn camera | Q / E (or mouse) | , / . |
 
